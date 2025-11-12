@@ -1,0 +1,5 @@
+com/taxiflash/user/infra/PassengerController.class
+com/taxiflash/user/Application.class
+com/taxiflash/user/application/PassengerService.class
+com/taxiflash/user/domain/Passenger.class
+com/taxiflash/user/infra/PassengerRepository.class

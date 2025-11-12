@@ -1,0 +1,4 @@
+com/taxiflash/driver/domain/Driver.class
+com/taxiflash/driver/infra/DriverController.class
+com/taxiflash/driver/Application.class
+com/taxiflash/driver/infra/DriverRepository.class

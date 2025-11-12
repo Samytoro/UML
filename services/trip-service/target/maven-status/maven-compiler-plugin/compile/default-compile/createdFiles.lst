@@ -1,0 +1,4 @@
+com/taxiflash/trip/Application.class
+com/taxiflash/trip/infra/TripController.class
+com/taxiflash/trip/domain/Trip.class
+com/taxiflash/trip/infra/TripRepository.class
